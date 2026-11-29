@@ -224,3 +224,6 @@ __marimo__/
 
 #windows
 desktop.ini
+
+# Playwright auth
+.auth/
