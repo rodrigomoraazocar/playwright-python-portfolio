@@ -224,6 +224,7 @@ __marimo__/
 
 #windows
 desktop.ini
+.vscode/
 
 # Playwright auth
 .auth/
